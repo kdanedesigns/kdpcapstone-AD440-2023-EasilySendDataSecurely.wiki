@@ -1,6 +1,6 @@
-AD440 Cloud Practicum Class 
+## AD440 Cloud Practicum Class 
 <br> 
-Notes 20230105
+**20230105**
 <br> 
 Easily send data securely:
 <br> 
@@ -37,19 +37,23 @@ Team Meetings – Monday 4:30pm Thursdays 4:30
 Kyle’s zoom for this Monday, then Donald will look into setting up a Teams meeting go into office, into teams,
 <br> 
 <br>
-4+1 Document Assignments:
+**4+1 Document Assignments:**
 <br>  
-Development View -  Karen
+<ul>
+<li>Development View - Karen</li>
 <br> 
-Process View - Aruinzaya
+<li>Process View - Aruinzaya</li>
 <br> 
-Logical View  Kyle
+<li>Logical View - Kyle</li>
 <br> 
-Physical View - Joette
+<li>Physical View - Joette</li>
 <br> 
-Scenario View (User) - Scott
+<li>Scenario View (User) - Scott</li>
 <br> 
-Scenario View (Developer)  Don
+<li>Scenario View (Developer) - Don</li>
+<br> 
+</ul>
+<br> 
 <br> 
 <br> 
 Kyle's Instructions for process:
