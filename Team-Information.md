@@ -36,27 +36,8 @@
     <td>mark.hansford@seattlecolleges.edu</td>
   </tr>
   <tr>
-    <td>Kyle Bastien (Instructor/Customer?</td>
+    <td>Kyle Bastien (Instructor/Customer)</td>
     <td>KyleBastien</td>
     <td>kyle.bastien@seattlecolleges.edu</td>
   </tr>
 </table>
-
- Name | Email | Github ID |<br> 
-| --- | --- | --- | <br> 
-| Ariunzaya Erdenebileg | ariunzaya.eb@gmail.com            | ariunzayaE         | 
-<br>
-| Donald Mains          | napomoi@yahoo.com                 | Napomoi            | 
-<br>
-| Joette Damo           | jcdamo@gmail.com                  | 1jc                | 
-<br>
-| Karen Petersen        | kdpcapstone@gmail.com             | kdpcapstone        | 
-<br>
-| Kyle Kennedy          | kylekenne@gmail.com               | kkennedy-gh        | 
-<br>
-| Scott Hansford        | mark.hansford@seattlecolleges.edu | zenwattage         | 
-<br> <br>
-## Instructor: 
-<br>
-| Kyle Bastien          | kyle.bastien@seattlecolleges.edu  | KyleBastien        | 
-<br>
