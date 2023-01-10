@@ -1,12 +1,11 @@
-## AD440 Cloud Practicum Class 
-<br> 
+## AD440 Cloud Practicum Class - Customer (Kyle Bastien) Interview Notes
 **20230105**
 <br> 
 Easily send data securely:
 <br> 
 A cloud service for emailing data in an encrypted format, and then enabling the reader to decrypt it.
 <br> 
-Kyle has no thoughts on how exactly this will be done.
+Kyle Bastien has no thoughts on how exactly this will be done.
 <br> 
 He wants to securely send a message, via text, discord, slack, email, ets,  to someone else, like sending a password or personal data, so he wants a REST API CLI input message built in the cloud (AWS) that will securely encrypt and decrypt a string message and key.
 <br> 
@@ -36,35 +35,15 @@ Team Meetings – Monday 4:30pm Thursdays 4:30
 <br> 
 Kyle’s zoom for this Monday, then Donald will look into setting up a Teams meeting go into office, into teams,
 <br> 
-<br>
-**4+1 Document Assignments:**
-<br>  
+<br> 
+**Kyle Bastien's General and Additional Instructions for Service Requirements / Process**
 <ul>
-<li>Development View - Karen</li>
+<li>UserA has a message and a key, they call the cloud service providing both and the cloud service responds back with an encrypted message</li>
 <br> 
-<li>Process View - Aruinzaya</li>
+<li>UserB gets encrypted message from UserA as well as the key via some other means that is not this cloud service (for example I personally call them and tell them the key, and then send the encrypted message over email). </li>
 <br> 
-<li>Logical View - Kyle</li>
-<br> 
-<li>Physical View - Joette</li>
-<br> 
-<li>Scenario View (User) - Scott</li>
-<br> 
-<li>Scenario View (Developer) - Don</li>
+<li>UserB calls the cloud service providing both the encrypted message and key and the cloud service decrypts it and sends back the message. </li>
+<br>
+<li>The Cloud Service also should never stores the key, or encrypted message, and the process should be totally secret from start to end. </li>
 <br> 
 </ul>
-<br> 
-<br> 
-<br> 
-Kyle's Instructions for process:
-<br> 
-UserA has a message and a key, they call the cloud service providing both and the cloud service responds back with an encrypted message
-<br> 
-UserB gets encrypted message from UserA as well as the key via some other means that is not this cloud service (for example I personally call them and tell them the key, and then send the encrypted message over email)
-<br> 
-UserB calls the cloud service providing both the encrypted message and key and the cloud service decrypts it and sends back the message
-[4:29 PM] That's the general user flow requirements. 
-<br> 
-The Cloud Service also should never stores the key, or encrypted message, and the process should be totally secret from start to end.
-<br> 
-That's the additional service requirements.
