@@ -1,6 +1,6 @@
 # H2 Team Members: </br>
 | Name | Email | Github ID | </br> 
-|------|-------|-----------|
+| ------ | ------- | ----------- |
 | Ariunzaya Erdenebileg | ariunzaya.eb@gmail.com | ariunzayaE | </br>
 | Donald Mains | napomoi@yahoo.com | Napomoi | </br>
 | Joette Damo | jcdamo@gmail.com | 1jc | </br>
