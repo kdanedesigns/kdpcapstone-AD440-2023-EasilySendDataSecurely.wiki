@@ -1,10 +1,8 @@
-Welcome to the kdpcapstone-AD440-2023-EasilySendDataSecurely wiki!
-
 Team Members:
-
-Joette Damo:            Email: jcdamo@gmail.com                    Github ID: 1jc
-Donald Mains:           Email: napomoi@yahoo.com                   Github ID: Napomoi
-Ariunzaya Erdenebileg:  Email: ariunzaya.eb@gmail.com              Github ID: ariunzayaE
-Kyle Kennedy            Email: kylekenne@gmail.com                 Github ID: kkennedy-gh
-Scott Hansford          Email: mark.hansford@seattlecolleges.edu   Github ID: zenwattage
-Kyle Bastien                                                       Github ID: KyleBastien
+** | Name | Email | Github ID | ** 
+| Joette Damo | jcdamo@gmail.com | 1jc |
+| Donald Mains | napomoi@yahoo.com | Napomoi |
+| Ariunzaya Erdenebileg | ariunzaya.eb@gmail.com | ariunzayaE |
+| Kyle Kennedy | kylekenne@gmail.com | kkennedy-gh |
+| Scott Hansford | mark.hansford@seattlecolleges.edu | zenwattage |
+| Kyle Bastien | kyle.bastien@seattlecolleges.edu | KyleBastien |
