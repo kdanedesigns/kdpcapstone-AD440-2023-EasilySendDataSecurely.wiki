@@ -16,5 +16,5 @@
 <br><br><br>
 Class Slides
 <br>
-<a href="https://canvas.seattlecolleges.edu/courses/10904/assignments/syllabus" target="_blank">20230105</a>
+<a href="https://canvas.seattlecolleges.edu/courses/10904/assignments/syllabus" target="_blank">All Class Slides Listed in Canvas Course Summary</a>
 <br>
