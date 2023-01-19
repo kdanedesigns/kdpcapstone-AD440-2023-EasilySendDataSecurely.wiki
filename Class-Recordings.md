@@ -7,14 +7,8 @@
 
 
 
-
-
-
-
-
-
 <br><br><br>
 Class Slides
 <br>
-<a href="https://canvas.seattlecolleges.edu/courses/10904/assignments/syllabus" target="_blank">All Class Slides Listed in Canvas Course Summary</a>
+<a href="https://canvas.seattlecolleges.edu/courses/10904/assignments/syllabus" target="_blank">All Class Slides Listed in Canvas. In the Course Summary section, click on the week you want to review, and then click on the AD 440 Practicum Week X (slides.com)</a>
 <br>
