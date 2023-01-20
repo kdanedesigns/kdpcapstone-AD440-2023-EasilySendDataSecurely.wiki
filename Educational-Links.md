@@ -3,7 +3,7 @@
 <br>
 ## CI
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
-## Encryption<br>
+## Encryption
 <br><a href="https://gist.github.com/jo/8619441" target="blank">Various Javascript Encryption/Decryption libraries</a>
 <br>
 ## Markdown Language<br>
