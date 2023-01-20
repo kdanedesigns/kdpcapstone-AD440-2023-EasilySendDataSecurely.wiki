@@ -25,7 +25,7 @@
    <tr>
       <th> 4+1 Scenario View (User)</th> 
       <th> Scott </th> 
-      <th> [User Scenarios View]<a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/scenario_view_hansford.png"> </th>
+      <th> <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/scenario_view_hansford.png">User Scenarios View</a></th>
    </tr>
    <tr>
       <th> 4+1 Scenario View (Developer)</th> 
