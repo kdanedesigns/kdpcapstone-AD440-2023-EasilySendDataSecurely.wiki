@@ -4,7 +4,7 @@
    <tr>
       <th> 4+1 Development View </th> 
       <th> Authored By: Karen Petersen </th> 
-      <th> <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/tree/kdp-4%2B1DeveloperDiagram/documentation" target="_blank">4+1 Development View-Karen.jpg</a></th>
+      <th> <a href="[https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/tree/kdp-4%2B1DeveloperDiagram/documentation" target="_blank"](https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Development%20View.jpg)>4+1 Development View-Karen.jpg</a></th>
    </tr>
    <tr>
       <th> 4+1 Development View</th> 
