@@ -1,10 +1,11 @@
 ## AWS 
 <br><a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a>
 <br>
-<br>
 ## CI
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
 ## Encryption<br>
+<br><a href="https://gist.github.com/jo/8619441" target="blank">Various Javascript Encryption/Decryption libraries</a>
+<br>
 ## Markdown Language<br>
 <a href="https://www.markdownguide.org" target="_blank">Learn Markdown at markdownguide.org</a><br>
 ## Node.js<br>
