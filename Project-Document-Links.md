@@ -2,9 +2,9 @@
 <br>
 <table>  
    <tr>
-      <th> Document Name </th> 
-      <th> Authored By </th> 
-      <th> Document Link</th>
+      <th> 4+1 Development View </th> 
+      <th> Authored By: Karen Petersen </th> 
+      <th> [Document Link](https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/tree/kdp-4%2B1DeveloperDiagram/documentation)</th>
    </tr>
    <tr>
       <th> 4+1 Development View</th> 
