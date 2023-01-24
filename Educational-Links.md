@@ -1,5 +1,10 @@
 ## AWS 
 <br><a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a>
+##EC2
+<br>
+<a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a>
+<br>
+<a href="https://github.com/aws-quickstart/quickstart-git2s3">Guide to connecting an S3 bucket to Git</a>
 <br>
 ## CI
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
