@@ -12,7 +12,7 @@
 <a href="https://www.markdownguide.org" target="_blank">Learn Markdown at markdownguide.org</a><br>
 ## Node.js<br>
 ##EC2
-<br><a href=https://github.com/KyleBastien/nodejs-to-ec2>
-<a href=https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html>
+<br><a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a>
+<a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html">EC2 INFO</a>
 ##S3
 
