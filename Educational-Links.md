@@ -1,6 +1,7 @@
 ## AWS 
 <br><a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a>
 ##EC2
+
 <br>
 <a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a>
 <br>
@@ -16,11 +17,5 @@
 ## Markdown Language<br>
 <a href="https://www.markdownguide.org" target="_blank">Learn Markdown at markdownguide.org</a><br>
 ## Node.js<br>
-##EC2
-<br>
-<a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a>
-<br>
-<a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html">EC2 INFO</a>
-<br>
-##S3
+
 
