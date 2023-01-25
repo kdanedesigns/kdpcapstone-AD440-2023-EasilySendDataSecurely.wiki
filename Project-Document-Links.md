@@ -20,7 +20,7 @@
    <tr>
       <th> 4+1 Physical View</th> 
       <th> Joette </th> 
-      <th> TBD </th>
+      <th> https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/1jc%20physical%20view/AD440%20physical%20view%20for%20project.png </th>
    </tr>
    <tr>
       <th> 4+1 Scenario View (User)</th> 
