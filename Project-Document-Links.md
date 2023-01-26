@@ -15,7 +15,7 @@
    <tr>
       <th> 4+1 Logical View</th> 
       <th> Kyle </th> 
-      <th> TBD </th>
+      <th> <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/files/10506672/logical_view_4_%2B_1_send_data_securely.pdf">4+1 Logical View</a></th>
    </tr>
    <tr>
       <th> 4+1 Physical View</th> 
