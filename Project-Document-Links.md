@@ -27,11 +27,11 @@
    <tr>
       <th> 4+1 Scenario View (User)</th> 
       <th> Scott </th> 
-      <th> <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/scenario_view_hansford.png">4+1 User Scenarios View</a></th>
+      <th> <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/scenario_view_hansford.png">4+1 Scenarios View - User </a></th>
    </tr>
    <tr>
       <th> 4+1 Scenario View (Developer)</th> 
       <th> Donald </th> 
-      <th> TBD </th>
+      <th> TBD 4+1 Scenarios View - Development </th>
    </tr>
 </table>
