@@ -7,10 +7,10 @@
 <br>
 <a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EelJP5iSPIJDm56ob7mYxSwBSi3zILCQmi8mzaCkJYVOuQ?e=HiNcrv" target="_blank">20230126 - Team Breakout Room 3</a>
 <br>
+<br>
 <a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/ERoCKmrr1qNJooMS1gHz61gBt_2sZd4V25xTxvAvpYxV_g" target="_blank">20230202 - Team Breakout Room 3</a>
 <br>
 
-https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/ERoCKmrr1qNJooMS1gHz61gBt_2sZd4V25xTxvAvpYxV_g
 
 <br><br><br>
 Class Slides
