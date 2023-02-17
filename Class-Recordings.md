@@ -13,8 +13,10 @@
 <br>
 <a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EfyGz0f2ZPxJr3mSuKJ_hy8BiMUHqd7e7fByDNLFoADldA" target="_blank">20230209 - Team Breakout Room 3</a>
 <br>
-
-https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EfyGz0f2ZPxJr3mSuKJ_hy8BiMUHqd7e7fByDNLFoADldA
+<br>
+<br>
+<a href="https://scedu-my.sharepoint.com/personal/ariunzaya_erdenebi1_seattlecolleges_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fariunzaya%5Ferdenebi1%5Fseattlecolleges%5Fedu%2FDocuments%2FRecordings%2FRoom%203%2D20230216%5F183655%2DMeeting%20Recording%2Emp4&ga=1" target="_blank">20230216 - Team Breakout Room 3</a>
+<br>
 
 <br><br><br>
 Class Slides
