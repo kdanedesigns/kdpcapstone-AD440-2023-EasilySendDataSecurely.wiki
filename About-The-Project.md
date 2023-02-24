@@ -13,7 +13,7 @@ Once the user ANS font set has been completed the ANS font set will be reflected
 Another feature will include the ability to save words in their ANS font set, with optional definition for the word, and can link an image of the word, that can be saved database, creating their own dictionary/encyclopedia. Add, update and delete options will be provided for this database.
 <br> 
 <br>
-Stretch Goals:
+### Stretch Goals:
 <br>
 * Provide the ability to download a text file in the generally viewed English font set (like a book), and translate it for viewing in the users specific ANS font set.
 
