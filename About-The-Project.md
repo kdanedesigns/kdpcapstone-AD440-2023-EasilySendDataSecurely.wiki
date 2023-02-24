@@ -6,11 +6,11 @@ Dyslexic people see ANS differently than most people. Our team project is to pro
 <br> <br>
 This repository will provide a website that allows a user to create a personalized font set of English ANS as the each user actually see's them, hence creating one or more new dyslexic ANS data sets, similar to creating a new language that can be translated to other languages. 
 <br>
-Initially, the user will create a dataset of each ANS.  Initially, this will be done by selecting from options provided for each ANS.  These options are created from a pre-defined, manually created ANS dataset that displays each unique ANS in multiple ways that many dyslexic people may identify with from one of the options. 
+Initially, the user will create a dataset (font set) of each ANS that will be mapped to the keyboard key id's. This will be done by selecting from pre-set options provided for each ANS.  These options are created from a manually created ANS font set that displays each unique ANS in multiple ways that many dyslexic people may identify with from one of the options. 
 <br>  
-Once the user ANS dataset has been completed the ANS will be mapped to the key id's for a keyboard.  Then as the user types, the display will reflect their ANS. They will be able to turn on an option to view the generally accepted view of an English ANS set as well as theirs so they can see the differences or similarities. 
+Once the user ANS font set has been completed the ANS font set will be reflected on the display as the user types. The user will be able to turn on/off an option to view the generally accepted view of an English ANS set under their font set so they can see the differences or similarities. 
 <br>
-Another feature will include the ability to save words in their ANS font set, with optional definition for the word, and can link an image of the word, that can be saved database, creating their own dictionary/encyclopedia. Add, Update and delete options will be provided for this database.
+Another feature will include the ability to save words in their ANS font set, with optional definition for the word, and can link an image of the word, that can be saved database, creating their own dictionary/encyclopedia. Add, update and delete options will be provided for this database.
 <br> 
 <br>
 Stretch Goals:
