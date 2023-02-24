@@ -14,7 +14,7 @@ Another feature will include the ability to save words in their ANS font set, wi
 <br> 
 <br>
 ### Stretch Goals:
-<br>
+
 * Provide the ability to download a text file in the generally viewed English font set (like a book), and translate it for viewing in the users specific ANS font set.
 
 * Provide the ability to save a text file using the user's ANS font set.
