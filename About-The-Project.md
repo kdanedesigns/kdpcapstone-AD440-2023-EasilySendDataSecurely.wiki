@@ -1,6 +1,6 @@
-**Welcome to the Inclusive Alphabet Project**
+# **Welcome to the Inclusive Alphabet Project**
 <br><br>
-Note:  ANS refers to Alpha Numeric and Special Characters
+### Note:  ANS refers to Alpha Numeric and Special Characters
 <br><br>
 Dyslexic people see ANS differently than most people. Our team project is to provide a way for people with dyslexia to create their own "language", and be able to translate it to and from the English language that is seen by people without dyslexia. The intent is to build one or more dyslexic databases of fonts and words that can be used in the future to help dyslexic users read and write in English on their own terms (include them as the individuals they are and how they see). 
 <br> <br>
