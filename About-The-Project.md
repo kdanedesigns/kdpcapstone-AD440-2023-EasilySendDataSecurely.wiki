@@ -16,11 +16,11 @@ Another feature will include the ability to save words in their ANS font set, wi
 Stretch Goals:
 <br>
 * Provide the ability to download a text file in the generally viewed English font set (like a book), and translate it for viewing in the users specific ANS font set.
-* <br>
+
 * Provide the ability to save a text file using the user's ANS font set.
-* <br>
+
 * Provide the ability to translate a file saved in the user's ANS font set to the generally accepted English font set.  
-* <br>
+
 * Provide the ability to display a usable keyboard that displays with the user's specific font (tablet, touchscreen laptop, Android phone and/or IOS).  
-* <br>
+
 * Provide an option for the user to write their own interpretation of an ANS using a laptop touch screen or stylist on an Android phone.
