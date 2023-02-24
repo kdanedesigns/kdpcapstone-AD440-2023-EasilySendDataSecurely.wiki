@@ -1,7 +1,7 @@
-**Welcome to the Easily Send Data Securely wiki page for the 2023 Winter AD440 Cloud Practicum Class!**
-<br>
+**Welcome to the Inclusive Alphabet Project**
+<br><br>
 Note:  ANS refers to Alpha Numeric and Special Characters
-<br>
+<br><br>
 Our team project is to provide a way for people with dyslexia to create their own "language", and be able to translate it to and from the English language that is seen by people without dyslexia. The intent is to build one or more dyslexic databases of fonts and words that can be used in the future to help dyslexic users read and write in English on their own terms (include them as the individuals they are and how they see). 
 <br> 
 Dyslexic people see ANS differently than most people. This repository will provide a website that allows a user to create a personalized font set of English ANS as the each user actually see's them, hence creating one or more new dyslexic ANS data sets, similar to creating a new language that can be translated to other languages. 
