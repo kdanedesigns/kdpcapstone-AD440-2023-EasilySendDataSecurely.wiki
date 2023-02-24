@@ -1,4 +1,4 @@
-# **Welcome to the Inclusive Alphabet Project**
+## **Welcome to the Inclusive Alphabet Project**
 <br><br>
 ### Note:  ANS refers to Alpha Numeric and Special Characters
 <br><br>
