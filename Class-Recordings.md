@@ -18,16 +18,14 @@
 <br>
 <a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EWdnV0_KHxpDtgz6J_p_9pQBR6SxO-fDYwCWcddj0HrpWQ" target="_blank">20230223 - Team Breakout Room 3</a>
 <br>
-
+<br>
+<a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/ETUE2AvMqbFChB7r5BzpPdsBRIN-plRgQ1V-OuKHGyWi2Q" target="_blank">20230302 - Class Discussion - Resolving Merge Conflicts 3</a>
+<br>
+<br>
+<a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EVGlzGwb4R1Gg7wTRYXJhFQBp0ifba5VD573p7RcVBN0Ww" target="_blank">20230302 - Team Breakout Room 3</a>
+<br>
 <br><br><br>
 Class Slides
 <br>
 <a href="https://canvas.seattlecolleges.edu/courses/10904/assignments/syllabus" target="_blank">All Class Slides Listed in Canvas. In the Course Summary section, click on the week you want to review, and then click on the AD 440 Practicum Week X (slides.com)</a>
 <br>
-
-
-
-
-
-
-
