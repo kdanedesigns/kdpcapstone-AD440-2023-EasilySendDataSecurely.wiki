@@ -30,8 +30,7 @@
 <br>
 <br>
 <a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EdaF5E6kDUJBk7XjEL5-pPMB1KB1FKKseHSSRgWvzvrgAA" target="_blank">20230309 - Team Breakout Room 3</a>
-<br>
-<br><br><br>
+<br><br>
 Class Slides
 <br>
 <a href="https://canvas.seattlecolleges.edu/courses/10904/assignments/syllabus" target="_blank">All Class Slides Listed in Canvas. In the Course Summary section, click on the week you want to review, and then click on the AD 440 Practicum Week X (slides.com)</a>
