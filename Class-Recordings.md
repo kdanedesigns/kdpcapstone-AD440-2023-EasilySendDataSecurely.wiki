@@ -24,6 +24,13 @@
 <br>
 <a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EVGlzGwb4R1Gg7wTRYXJhFQBp0ifba5VD573p7RcVBN0Ww" target="_blank">20230302 - Team Breakout Room 3</a>
 <br>
+<br>
+<br>
+<a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EV6wQ1F5tN5Nu8QYjpy66EgB4kl85K-sa4IaOF9u5cp5wQ" target="_blank">20230309 - Class Discussion - Final Presentation Expectations</a>
+<br>
+<br>
+<a href="https://scedu-my.sharepoint.com/:v:/g/personal/karen_d_petersen_seattlecolleges_edu/EdaF5E6kDUJBk7XjEL5-pPMB1KB1FKKseHSSRgWvzvrgAA" target="_blank">20230309 - Team Breakout Room 3</a>
+<br>
 <br><br><br>
 Class Slides
 <br>
