@@ -1,7 +1,7 @@
 **Welcome to the kdpcapstone-AD440-2023-EasilySendDataSecurely wiki!**
 
 
-![image](https://user-images.githubusercontent.com/34551673/224487914-2ee55edb-8d55-4b29-8621-9ba241362867.png)
+![image](https://www.simplilearn.com/ice9/free_resources_article_thumb/What_are_the_Most_Effective_Data_Encryption_Techniques.jpg)
 
 <html>
 <body>
