@@ -3,14 +3,14 @@
 <table>  
    <tr>
       <th> 4+1 Development View </th> 
-      <th> Authored By: Karen Petersen </th> 
-           <th> <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-Architecture-Landscape.jpg">Architectural Flow</a>
-      <br>
-      <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-DevelopmentView.png">4+1 Development View</a>
-      <br>
+      <th> Authored By: Karen Petersen </th>
+           <th><a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-UIFlow.png">UI Flow</a>
+           <br> 
+           <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-Architecture-Landscape.jpg">Architectural Flow</a>
+           <br>
       <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-SystemOverview.png">4+1 System Overview</a>
       <br>
-      <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-UIFlow.png">UI Flow</a>
+<a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-DevelopmentView.png">4+1 Development View</a>
       </th>
     </tr>
  
