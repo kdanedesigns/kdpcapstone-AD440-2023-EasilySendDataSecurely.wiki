@@ -10,7 +10,7 @@
       <br>
       <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-SystemOverview.png">4+1 System Overview</a>
       <br>
-      <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-UIFlow.png">4+1 UI Flow</a>
+      <a href="https://github.com/kdanedesigns/kdpcapstone-AD440-2023-EasilySendDataSecurely/blob/main/documentation/Turnover-UIFlow.png">UI Flow</a>
       </th>
     </tr>
  
